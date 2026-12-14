@@ -9,10 +9,10 @@
     .d3 { animation: bounceDot 1.8s ease-in-out 0.5s infinite; }
     .d4 { animation: bounceDot 1.8s ease-in-out 0.75s infinite; }
   </style>
-  <path d="M 30 14 Q 60 6 90 14 T 150 14 T 210 14 T 270 14 T 330 14 T 390 14" fill="none" stroke="#1B1B2F" stroke-opacity="0.25" stroke-width="2" stroke-linecap="round"/>
-  <path d="M 510 14 Q 540 6 570 14 T 630 14 T 690 14 T 750 14 T 810 14 T 870 14" fill="none" stroke="#1B1B2F" stroke-opacity="0.25" stroke-width="2" stroke-linecap="round"/>
-  <circle cx="420" cy="14" r="5" fill="#FFD23F" stroke="#1B1B2F" stroke-width="1.8" class="d1"/>
-  <circle cx="440" cy="14" r="5" fill="#FF6B4A" stroke="#1B1B2F" stroke-width="1.8" class="d2"/>
-  <circle cx="460" cy="14" r="5" fill="#2CE5A7" stroke="#1B1B2F" stroke-width="1.8" class="d3"/>
-  <circle cx="480" cy="14" r="5" fill="#5CA4FF" stroke="#1B1B2F" stroke-width="1.8" class="d4"/>
+  <path d="M 30 14 Q 60 6 90 14 T 150 14 T 210 14 T 270 14 T 330 14 T 390 14" fill="none" stroke="#FFD23F" stroke-opacity="0.55" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 510 14 Q 540 6 570 14 T 630 14 T 690 14 T 750 14 T 810 14 T 870 14" fill="none" stroke="#FFD23F" stroke-opacity="0.55" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="420" cy="14" r="5.2" fill="#FFD23F" stroke="#1B1B2F" stroke-width="1.8" class="d1"/>
+  <circle cx="440" cy="14" r="5.2" fill="#FF6B4A" stroke="#1B1B2F" stroke-width="1.8" class="d2"/>
+  <circle cx="460" cy="14" r="5.2" fill="#2CE5A7" stroke="#1B1B2F" stroke-width="1.8" class="d3"/>
+  <circle cx="480" cy="14" r="5.2" fill="#5CA4FF" stroke="#1B1B2F" stroke-width="1.8" class="d4"/>
 </svg>

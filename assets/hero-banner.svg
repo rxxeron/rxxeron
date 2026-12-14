@@ -84,22 +84,24 @@
       <circle cx="505" cy="56" r="3.5" fill="#2CE5A7" stroke="#1B1B2F" stroke-width="1.4"/>
     </g>
 
-    <!-- Sparkle Accent -->
-    <g class="spark" transform="translate(560, 266)">
-      <path d="M 0 -10 L 2.5 -2.5 L 10 0 L 2.5 2.5 L 0 10 L -2.5 2.5 L -10 0 L -2.5 -2.5 Z" fill="#FFD23F" stroke="#1B1B2F" stroke-width="1.5" stroke-linejoin="round"/>
+    <!-- Sparkle Accent (outer translate, inner animation so CSS transform never resets position) -->
+    <g transform="translate(556, 268)">
+      <g class="spark">
+        <path d="M 0 -11 L 2.8 -2.8 L 11 0 L 2.8 2.8 L 0 11 L -2.8 2.8 L -11 0 L -2.8 -2.8 Z" fill="#FFD23F" stroke="#1B1B2F" stroke-width="1.6" stroke-linejoin="round"/>
+      </g>
     </g>
 
     <!-- ==================== RIGHT SIDE: JOLLY PYTHON CODE MONITOR ==================== -->
-    <g transform="translate(580, 52)">
+    <g transform="translate(576, 62)">
       <!-- Hard Shadow -->
-      <rect x="6" y="6" width="276" height="232" rx="18" fill="#1B1B2F"/>
+      <rect x="6" y="6" width="280" height="226" rx="18" fill="#1B1B2F"/>
       <!-- Dark IDE Window -->
-      <rect width="276" height="232" rx="18" fill="#1B1B2F" stroke="#1B1B2F" stroke-width="2.5"/>
+      <rect width="280" height="226" rx="18" fill="#1B1B2F" stroke="#1B1B2F" stroke-width="2.5"/>
 
       <!-- Window Header Bar -->
-      <rect x="2" y="2" width="272" height="32" rx="16" fill="#282844"/>
-      <rect x="2" y="20" width="272" height="14" fill="#282844"/>
-      <line x1="2" y1="34" x2="274" y2="34" stroke="#3A3A5C" stroke-width="1.2"/>
+      <rect x="2" y="2" width="276" height="32" rx="16" fill="#282844"/>
+      <rect x="2" y="20" width="276" height="14" fill="#282844"/>
+      <line x1="2" y1="34" x2="278" y2="34" stroke="#3A3A5C" stroke-width="1.2"/>
 
       <circle cx="18" cy="18" r="4.5" fill="#FF6B4A"/>
       <circle cx="33" cy="18" r="4.5" fill="#FFD23F"/>
@@ -107,7 +109,7 @@
       <text x="66" y="21.5" fill="#FFD23F" font-size="10.5" font-weight="700" class="mono">rxxeron.py</text>
 
       <!-- Pulsing Live Status Dot -->
-      <circle cx="256" cy="18" r="4" fill="#2CE5A7" class="led"/>
+      <circle cx="260" cy="18" r="4" fill="#2CE5A7" class="led"/>
 
       <!-- Syntax-Highlighted Python Code Body -->
       <g transform="translate(16, 56)" class="mono" font-size="11">
@@ -135,38 +137,46 @@
         <text x="26" y="110" fill="#BEE0FF">"vibe":</text>
         <text x="78" y="110" fill="#FF8FAB">"jolly &amp; shipping :)"</text>
 
-        <text x="0" y="132" fill="#7C7CA0">7</text>
-        <text x="18" y="132" fill="#FFF9ED">}</text>
+        <text x="0" y="130" fill="#7C7CA0">7</text>
+        <text x="18" y="130" fill="#FFF9ED">}</text>
 
         <!-- Prompt Line -->
-        <line x1="0" y1="146" x2="244" y2="146" stroke="#313152" stroke-width="1"/>
-        <text x="0" y="164" fill="#2CE5A7">$</text>
-        <text x="14" y="164" fill="#FFF9ED">python3 rxxeron.py</text>
-        <rect x="144" y="153" width="7" height="13" fill="#FFD23F" class="cur"/>
+        <line x1="0" y1="143" x2="248" y2="143" stroke="#313152" stroke-width="1"/>
+        <text x="0" y="160" fill="#2CE5A7">$</text>
+        <text x="14" y="160" fill="#FFF9ED">python3 rxxeron.py</text>
+        <rect x="144" y="149" width="7" height="13" fill="#FFD23F" class="cur"/>
       </g>
     </g>
 
     <!-- ==================== ANIMATED JOLLY PYTHON MASCOT BADGE ==================== -->
-    <!-- Perched playfully on top-right corner of the code monitor! -->
-    <g class="snake-wave" transform="translate(772, 20)">
-      <!-- Sticker Backing -->
-      <rect x="3" y="3" width="94" height="44" rx="22" fill="#1B1B2F"/>
-      <rect width="94" height="44" rx="22" fill="#FFF9ED" stroke="#1B1B2F" stroke-width="2.2"/>
+    <!-- Outer translate keeps it cleanly perched on top-right of the code monitor! -->
+    <g transform="translate(744, 24)">
+      <g class="snake-wave">
+        <!-- Sticker Backing -->
+        <rect x="3" y="3" width="118" height="48" rx="24" fill="#1B1B2F"/>
+        <rect width="118" height="48" rx="24" fill="#FFF9ED" stroke="#1B1B2F" stroke-width="2.4"/>
 
-      <!-- Cute Animated Dual-Tone Python Snake -->
-      <g class="py-badge" transform="translate(14, 9)">
-        <!-- Blue Python Body Wave -->
-        <path d="M 4 18 C 4 6, 20 6, 22 14 C 24 22, 38 22, 42 13 C 45 7, 54 7, 58 12" fill="none" stroke="#1B1B2F" stroke-width="11" stroke-linecap="round"/>
-        <path d="M 4 18 C 4 6, 20 6, 22 14" fill="none" stroke="#5CA4FF" stroke-width="7.2" stroke-linecap="round"/>
-        <!-- Yellow Python Tail/Head Wave -->
-        <path d="M 22 14 C 24 22, 38 22, 42 13 C 45 7, 54 7, 58 12" fill="none" stroke="#FFD23F" stroke-width="7.2" stroke-linecap="round"/>
-        <!-- Snake Head -->
-        <circle cx="58" cy="12" r="6.2" fill="#FFD23F" stroke="#1B1B2F" stroke-width="2"/>
-        <!-- Cute Eye -->
-        <circle cx="59.5" cy="10.5" r="1.7" fill="#1B1B2F"/>
-        <!-- Playful Flicking Tongue -->
-        <g class="tongue" transform="translate(64, 12)">
-          <path d="M 0 0 H 6 M 6 0 L 9 -2.5 M 6 0 L 9 2.5" fill="none" stroke="#FF6B4A" stroke-width="1.6" stroke-linecap="round"/>
+        <!-- Cute Animated Dual-Tone Python Snake -->
+        <g transform="translate(18, 10)">
+          <g class="py-badge">
+            <!-- Outline -->
+            <path d="M 4 20 C 4 6, 22 6, 25 15 C 28 24, 44 24, 49 14 C 53 7, 64 7, 69 13" fill="none" stroke="#1B1B2F" stroke-width="12.5" stroke-linecap="round"/>
+            <!-- Sky Blue Segment -->
+            <path d="M 4 20 C 4 6, 22 6, 25 15" fill="none" stroke="#5CA4FF" stroke-width="8" stroke-linecap="round"/>
+            <!-- Sunshine Yellow Segment -->
+            <path d="M 25 15 C 28 24, 44 24, 49 14 C 53 7, 64 7, 69 13" fill="none" stroke="#FFD23F" stroke-width="8" stroke-linecap="round"/>
+            <!-- Snake Head -->
+            <circle cx="69" cy="13" r="7" fill="#FFD23F" stroke="#1B1B2F" stroke-width="2.2"/>
+            <!-- Cute Eye + Shine -->
+            <circle cx="71" cy="11.2" r="2.1" fill="#1B1B2F"/>
+            <circle cx="71.6" cy="10.6" r="0.7" fill="#FFF9ED"/>
+            <!-- Playful Flicking Tongue -->
+            <g transform="translate(76, 13)">
+              <g class="tongue">
+                <path d="M 0 0 H 7 M 7 0 L 10.5 -2.8 M 7 0 L 10.5 2.8" fill="none" stroke="#FF6B4A" stroke-width="1.8" stroke-linecap="round"/>
+              </g>
+            </g>
+          </g>
         </g>
       </g>
     </g>

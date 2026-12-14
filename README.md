@@ -91,7 +91,7 @@
 <h3 align="center">GitHub Vibes & Stats</h3>
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=rxxeron&show_icons=true&include_all_commits=true&count_private=true&bg_color=FFF9ED&title_color=FF6B4A&icon_color=1B1B2F&text_color=1B1B2F&border_color=1B1B2F&border_radius=16" alt="Md. Rakibul Hasan's GitHub Stats"/>
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=rxxeron&show_icons=true&count_private=true&bg_color=FFF9ED&title_color=FF6B4A&icon_color=1B1B2F&text_color=1B1B2F&border_color=1B1B2F&border_radius=16" alt="Md. Rakibul Hasan's GitHub Stats"/>
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rxxeron&layout=compact&langs_count=8&bg_color=FFF9ED&title_color=FF6B4A&text_color=1B1B2F&border_color=1B1B2F&border_radius=16" alt="Top Languages"/>
 </p>
 
