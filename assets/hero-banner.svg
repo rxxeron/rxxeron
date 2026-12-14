@@ -1,0 +1,251 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 338" width="100%" height="338">
+  <defs>
+    <!-- Crisp Tech Blueprint Grid -->
+    <pattern id="techGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1B1B2F" stroke-width="0.7" stroke-opacity="0.065"/>
+    </pattern>
+
+    <clipPath id="heroClip">
+      <rect x="8" y="8" width="876" height="312" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Space Grotesk', 'Plus Jakarta Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.8); }
+    }
+    @keyframes traceFlow {
+      0% { stroke-dashoffset: 260; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes slither {
+      0%, 100% { transform: translateY(0px) rotate(-1.5deg); }
+      50% { transform: translateY(-5px) rotate(2deg); }
+    }
+    @keyframes tongueFlick {
+      0%, 72%, 100% { transform: scaleX(0.1); opacity: 0; }
+      78%, 92% { transform: scaleX(1); opacity: 1; }
+    }
+    @keyframes pySpin {
+      0%, 100% { transform: rotate(-4deg) scale(1); }
+      50% { transform: rotate(4deg) scale(1.04); }
+    }
+    @keyframes twinkle {
+      0%, 100% { transform: scale(1) rotate(0deg); }
+      50% { transform: scale(0.75) rotate(20deg); }
+    }
+
+    .cur { animation: blink 1s step-end infinite; }
+    .led { transform-box: fill-box; transform-origin: center; animation: pulseDot 2s ease-in-out infinite; }
+    .trace-a { stroke-dasharray: 42 218; animation: traceFlow 4.2s linear infinite; }
+    .trace-b { stroke-dasharray: 36 224; animation: traceFlow 5.4s linear reverse infinite; }
+    .py-badge { transform-box: fill-box; transform-origin: center; animation: pySpin 3.6s ease-in-out infinite; }
+    .snake-wave { transform-box: fill-box; transform-origin: center; animation: slither 3.2s ease-in-out infinite; }
+    .tongue { transform-box: fill-box; transform-origin: left center; animation: tongueFlick 2.8s ease-in-out infinite; }
+    .spark { transform-box: fill-box; transform-origin: center; animation: twinkle 2.8s ease-in-out infinite; }
+  </style>
+
+  <!-- Crisp Neo-Brutalist Hard Offset Shadow -->
+  <rect x="16" y="16" width="876" height="312" rx="24" fill="#1B1B2F"/>
+
+  <!-- Main Sunny Cream Canvas -->
+  <g clip-path="url(#heroClip)">
+    <rect x="8" y="8" width="876" height="312" rx="24" fill="#FFF9ED"/>
+    <rect x="8" y="8" width="876" height="312" fill="url(#techGrid)"/>
+
+    <!-- Soft Joyful Color Blobs -->
+    <circle cx="835" cy="56" r="115" fill="#FFD23F" opacity="0.4"/>
+    <circle cx="780" cy="300" r="95" fill="#9BF6D5" opacity="0.48"/>
+    <circle cx="38" cy="308" r="80" fill="#FFC4D6" opacity="0.38"/>
+
+    <!-- Top 4-Color Studio Accent Bar -->
+    <rect x="8" y="8" width="220" height="7" fill="#FFD23F"/>
+    <rect x="228" y="8" width="220" height="7" fill="#FF6B4A"/>
+    <rect x="448" y="8" width="220" height="7" fill="#2CE5A7"/>
+    <rect x="668" y="8" width="216" height="7" fill="#5CA4FF"/>
+    <line x1="8" y1="15" x2="884" y2="15" stroke="#1B1B2F" stroke-width="2.2"/>
+
+    <!-- Playful Animated Circuit Traces -->
+    <g fill="none" stroke-width="1.8" stroke-linecap="round">
+      <path d="M 8 272 H 68 L 86 290 H 210" stroke="#1B1B2F" stroke-opacity="0.16"/>
+      <path d="M 8 272 H 68 L 86 290 H 210" stroke="#FF6B4A" class="trace-a"/>
+      <circle cx="210" cy="290" r="3.5" fill="#FF6B4A" stroke="#1B1B2F" stroke-width="1.4"/>
+
+      <path d="M 505 56 H 552 L 570 74 H 592" stroke="#1B1B2F" stroke-opacity="0.16"/>
+      <path d="M 505 56 H 552 L 570 74 H 592" stroke="#2CE5A7" class="trace-b"/>
+      <circle cx="505" cy="56" r="3.5" fill="#2CE5A7" stroke="#1B1B2F" stroke-width="1.4"/>
+    </g>
+
+    <!-- Sparkle Accent -->
+    <g class="spark" transform="translate(560, 266)">
+      <path d="M 0 -10 L 2.5 -2.5 L 10 0 L 2.5 2.5 L 0 10 L -2.5 2.5 L -10 0 L -2.5 -2.5 Z" fill="#FFD23F" stroke="#1B1B2F" stroke-width="1.5" stroke-linejoin="round"/>
+    </g>
+
+    <!-- ==================== RIGHT SIDE: JOLLY PYTHON CODE MONITOR ==================== -->
+    <g transform="translate(580, 52)">
+      <!-- Hard Shadow -->
+      <rect x="6" y="6" width="276" height="232" rx="18" fill="#1B1B2F"/>
+      <!-- Dark IDE Window -->
+      <rect width="276" height="232" rx="18" fill="#1B1B2F" stroke="#1B1B2F" stroke-width="2.5"/>
+
+      <!-- Window Header Bar -->
+      <rect x="2" y="2" width="272" height="32" rx="16" fill="#282844"/>
+      <rect x="2" y="20" width="272" height="14" fill="#282844"/>
+      <line x1="2" y1="34" x2="274" y2="34" stroke="#3A3A5C" stroke-width="1.2"/>
+
+      <circle cx="18" cy="18" r="4.5" fill="#FF6B4A"/>
+      <circle cx="33" cy="18" r="4.5" fill="#FFD23F"/>
+      <circle cx="48" cy="18" r="4.5" fill="#2CE5A7"/>
+      <text x="66" y="21.5" fill="#FFD23F" font-size="10.5" font-weight="700" class="mono">rxxeron.py</text>
+
+      <!-- Pulsing Live Status Dot -->
+      <circle cx="256" cy="18" r="4" fill="#2CE5A7" class="led"/>
+
+      <!-- Syntax-Highlighted Python Code Body -->
+      <g transform="translate(16, 56)" class="mono" font-size="11">
+        <text x="0" y="0" fill="#7C7CA0">1</text>
+        <text x="18" y="0" fill="#FFD23F">rakibul</text>
+        <text x="72" y="0" fill="#FFF9ED">= {</text>
+
+        <text x="0" y="22" fill="#7C7CA0">2</text>
+        <text x="26" y="22" fill="#BEE0FF">"main":</text>
+        <text x="78" y="22" fill="#9BF6D5">["Prep404", "EWUMate"],</text>
+
+        <text x="0" y="44" fill="#7C7CA0">3</text>
+        <text x="26" y="44" fill="#BEE0FF">"core":</text>
+        <text x="78" y="44" fill="#FFD23F">["Python", "Flutter"],</text>
+
+        <text x="0" y="66" fill="#7C7CA0">4</text>
+        <text x="26" y="66" fill="#BEE0FF">"more":</text>
+        <text x="78" y="66" fill="#FFD6BA">["C++", "TS", "AI/ML"],</text>
+
+        <text x="0" y="88" fill="#7C7CA0">5</text>
+        <text x="26" y="88" fill="#BEE0FF">"city":</text>
+        <text x="78" y="88" fill="#9BF6D5">"Dhaka, Bangladesh",</text>
+
+        <text x="0" y="110" fill="#7C7CA0">6</text>
+        <text x="26" y="110" fill="#BEE0FF">"vibe":</text>
+        <text x="78" y="110" fill="#FF8FAB">"jolly &amp; shipping :)"</text>
+
+        <text x="0" y="132" fill="#7C7CA0">7</text>
+        <text x="18" y="132" fill="#FFF9ED">}</text>
+
+        <!-- Prompt Line -->
+        <line x1="0" y1="146" x2="244" y2="146" stroke="#313152" stroke-width="1"/>
+        <text x="0" y="164" fill="#2CE5A7">$</text>
+        <text x="14" y="164" fill="#FFF9ED">python3 rxxeron.py</text>
+        <rect x="144" y="153" width="7" height="13" fill="#FFD23F" class="cur"/>
+      </g>
+    </g>
+
+    <!-- ==================== ANIMATED JOLLY PYTHON MASCOT BADGE ==================== -->
+    <!-- Perched playfully on top-right corner of the code monitor! -->
+    <g class="snake-wave" transform="translate(772, 20)">
+      <!-- Sticker Backing -->
+      <rect x="3" y="3" width="94" height="44" rx="22" fill="#1B1B2F"/>
+      <rect width="94" height="44" rx="22" fill="#FFF9ED" stroke="#1B1B2F" stroke-width="2.2"/>
+
+      <!-- Cute Animated Dual-Tone Python Snake -->
+      <g class="py-badge" transform="translate(14, 9)">
+        <!-- Blue Python Body Wave -->
+        <path d="M 4 18 C 4 6, 20 6, 22 14 C 24 22, 38 22, 42 13 C 45 7, 54 7, 58 12" fill="none" stroke="#1B1B2F" stroke-width="11" stroke-linecap="round"/>
+        <path d="M 4 18 C 4 6, 20 6, 22 14" fill="none" stroke="#5CA4FF" stroke-width="7.2" stroke-linecap="round"/>
+        <!-- Yellow Python Tail/Head Wave -->
+        <path d="M 22 14 C 24 22, 38 22, 42 13 C 45 7, 54 7, 58 12" fill="none" stroke="#FFD23F" stroke-width="7.2" stroke-linecap="round"/>
+        <!-- Snake Head -->
+        <circle cx="58" cy="12" r="6.2" fill="#FFD23F" stroke="#1B1B2F" stroke-width="2"/>
+        <!-- Cute Eye -->
+        <circle cx="59.5" cy="10.5" r="1.7" fill="#1B1B2F"/>
+        <!-- Playful Flicking Tongue -->
+        <g class="tongue" transform="translate(64, 12)">
+          <path d="M 0 0 H 6 M 6 0 L 9 -2.5 M 6 0 L 9 2.5" fill="none" stroke="#FF6B4A" stroke-width="1.6" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- ==================== LEFT SIDE: BOLD JOLLY + TECHY INTRO ==================== -->
+    <g transform="translate(42, 42)">
+      <!-- Terminal Prompt Pill + University Meta -->
+      <g>
+        <rect x="3" y="3" width="194" height="30" rx="15" fill="#1B1B2F"/>
+        <rect x="0" y="0" width="194" height="30" rx="15" fill="#1B1B2F" stroke="#1B1B2F" stroke-width="2"/>
+        <text x="14" y="19.5" fill="#2CE5A7" font-size="11.5" font-weight="800" class="mono">$</text>
+        <text x="27" y="19.5" fill="#FFF9ED" font-size="11.5" font-weight="700" class="mono">whoami</text>
+        <text x="80" y="19.5" fill="#FFD23F" font-size="11.5" font-weight="800" class="mono">--@rxxeron</text>
+
+        <text x="210" y="19.5" fill="#545470" font-size="11" font-weight="700" letter-spacing="0.8" class="mono">ICE @ EWU · DHAKA</text>
+      </g>
+
+      <!-- Big Friendly Name -->
+      <text x="0" y="90" fill="#1B1B2F" font-size="46" font-weight="900" letter-spacing="-1.2" class="sans">Md. Rakibul Hasan</text>
+
+      <!-- Crisp Wavy Sunshine Underline -->
+      <path d="M 2 103 Q 24 96 46 103 T 90 103 T 134 103 T 178 103 T 222 103 T 266 103 T 310 103 T 354 103" fill="none" stroke="#FFD23F" stroke-width="6.5" stroke-linecap="round"/>
+      <path d="M 2 103 Q 24 96 46 103 T 90 103 T 134 103 T 178 103 T 222 103 T 266 103 T 310 103 T 354 103" fill="none" stroke="#1B1B2F" stroke-width="1.5" stroke-linecap="round" opacity="0.45"/>
+
+      <!-- Human Techy Subtitle -->
+      <text x="2" y="138" fill="#2A2A40" font-size="15" font-weight="600" class="sans">
+        Building joyful, high-impact apps — <tspan fill="#E84A27" font-weight="800">Prep404</tspan>, <tspan fill="#0B8F63" font-weight="800">EWUMate</tspan>
+      </text>
+      <text x="2" y="160" fill="#2A2A40" font-size="15" font-weight="600" class="sans">
+        &amp; exploring <tspan fill="#1B1B2F" font-weight="800">Python, Flutter, C++ &amp; AI / ML</tspan>.
+      </text>
+
+      <!-- Tech Pills Row 1: Core Tech Stack Front & Center -->
+      <g transform="translate(0, 182)" class="mono" font-size="11" font-weight="800">
+        <!-- Python -->
+        <rect x="2.5" y="2.5" width="84" height="30" rx="10" fill="#1B1B2F"/>
+        <rect x="0" y="0" width="84" height="30" rx="10" fill="#FFD23F" stroke="#1B1B2F" stroke-width="2"/>
+        <text x="42" y="19" text-anchor="middle" fill="#1B1B2F">Python</text>
+
+        <!-- Flutter -->
+        <g transform="translate(94, 0)">
+          <rect x="2.5" y="2.5" width="88" height="30" rx="10" fill="#1B1B2F"/>
+          <rect x="0" y="0" width="88" height="30" rx="10" fill="#9BF6D5" stroke="#1B1B2F" stroke-width="2"/>
+          <text x="44" y="19" text-anchor="middle" fill="#1B1B2F">Flutter</text>
+        </g>
+
+        <!-- C / C++ -->
+        <g transform="translate(192, 0)">
+          <rect x="2.5" y="2.5" width="84" height="30" rx="10" fill="#1B1B2F"/>
+          <rect x="0" y="0" width="84" height="30" rx="10" fill="#BEE0FF" stroke="#1B1B2F" stroke-width="2"/>
+          <text x="42" y="19" text-anchor="middle" fill="#1B1B2F">C / C++</text>
+        </g>
+
+        <!-- AI / ML -->
+        <g transform="translate(286, 0)">
+          <rect x="2.5" y="2.5" width="86" height="30" rx="10" fill="#1B1B2F"/>
+          <rect x="0" y="0" width="86" height="30" rx="10" fill="#FFC4D6" stroke="#1B1B2F" stroke-width="2"/>
+          <text x="43" y="19" text-anchor="middle" fill="#1B1B2F">AI / ML</text>
+        </g>
+
+        <!-- TypeScript -->
+        <g transform="translate(382, 0)">
+          <rect x="2.5" y="2.5" width="104" height="30" rx="10" fill="#1B1B2F"/>
+          <rect x="0" y="0" width="104" height="30" rx="10" fill="#FFD6BA" stroke="#1B1B2F" stroke-width="2"/>
+          <text x="52" y="19" text-anchor="middle" fill="#1B1B2F">TypeScript</text>
+        </g>
+      </g>
+
+      <!-- Row 2: Portfolio CTA + Availability -->
+      <g transform="translate(0, 224)">
+        <rect x="3" y="3" width="194" height="34" rx="12" fill="#FF6B4A"/>
+        <rect x="0" y="0" width="194" height="34" rx="12" fill="#1B1B2F" stroke="#1B1B2F" stroke-width="2"/>
+        <text x="97" y="21.5" text-anchor="middle" fill="#FFD23F" font-size="12" font-weight="800" class="mono">rxxeron.github.io ↗</text>
+
+        <text x="212" y="21" fill="#46465E" font-size="11.5" font-weight="700" class="mono">● Open to cool collabs</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Crisp Ink Outer Frame -->
+  <rect x="8" y="8" width="876" height="312" rx="24" fill="none" stroke="#1B1B2F" stroke-width="3"/>
+</svg>

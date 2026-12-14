@@ -1,0 +1,306 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 634" width="100%" height="634">
+  <style>
+    .sans { font-family: 'Space Grotesk', 'Plus Jakarta Sans', 'Segoe UI', sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+
+    @keyframes packetRun {
+      0% { stroke-dashoffset: 120; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes scanMove {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(30px); }
+    }
+    @keyframes bubbleHop {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-3px); }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+
+    .pkt-a { stroke-dasharray: 18 102; animation: packetRun 2.4s linear infinite; }
+    .pkt-b { stroke-dasharray: 18 102; animation: packetRun 3.0s linear 0.9s infinite; }
+    .laser { animation: scanMove 2.1s ease-in-out infinite; }
+    .hop-a { animation: bubbleHop 2.2s ease-in-out infinite; }
+    .hop-b { animation: bubbleHop 2.2s ease-in-out 0.9s infinite; }
+    .cur { animation: blink 1s step-end infinite; }
+    .pdot { animation: pulseDot 2s ease-in-out infinite; }
+  </style>
+
+  <!-- ==================== ROW 1: FLAGSHIP DUO (2 x 430px, 16px gap) ==================== -->
+
+  <!-- CARD 1: PREP404 (Sunshine Yellow) -->
+  <g transform="translate(8, 6)">
+    <rect x="6" y="6" width="430" height="226" rx="20" fill="#1B1B2F"/>
+    <rect width="430" height="226" rx="20" fill="#FFD23F" stroke="#1B1B2F" stroke-width="2.8"/>
+
+    <!-- Top Badge -->
+    <rect x="20" y="18" width="128" height="24" rx="12" fill="#1B1B2F"/>
+    <text x="84" y="34" text-anchor="middle" fill="#FFD23F" font-size="10.5" font-weight="800" class="mono">★ MAIN THING #1</text>
+
+    <!-- Animated Microservices Flow Diagram -->
+    <g transform="translate(242, 18)">
+      <rect x="3" y="3" width="168" height="94" rx="14" fill="#1B1B2F"/>
+      <rect width="168" height="94" rx="14" fill="#FFF9ED" stroke="#1B1B2F" stroke-width="2.2"/>
+      <!-- Curved Routes -->
+      <path d="M 40 47 H 74 C 92 47, 94 24, 120 24" stroke="#1B1B2F" stroke-width="1.7" fill="none"/>
+      <path d="M 40 47 H 120" stroke="#1B1B2F" stroke-width="1.7" fill="none"/>
+      <path d="M 40 47 H 74 C 92 47, 94 70, 120 70" stroke="#1B1B2F" stroke-width="1.7" fill="none"/>
+      <!-- Traveling Packets -->
+      <path d="M 40 47 H 74 C 92 47, 94 24, 120 24" stroke="#FF6B4A" stroke-width="2.6" fill="none" class="pkt-a"/>
+      <path d="M 40 47 H 74 C 92 47, 94 70, 120 70" stroke="#2CE5A7" stroke-width="2.6" fill="none" class="pkt-b"/>
+
+      <rect x="10" y="36" width="32" height="22" rx="6" fill="#5CA4FF" stroke="#1B1B2F" stroke-width="1.8"/>
+      <text x="26" y="50" text-anchor="middle" fill="#1B1B2F" font-size="8" font-weight="800" class="mono">APP</text>
+
+      <circle cx="76" cy="47" r="11" fill="#FFD23F" stroke="#1B1B2F" stroke-width="1.8"/>
+      <text x="76" y="50" text-anchor="middle" fill="#1B1B2F" font-size="7" font-weight="800" class="mono">GW</text>
+
+      <rect x="120" y="15" width="36" height="18" rx="5" fill="#9BF6D5" stroke="#1B1B2F" stroke-width="1.6"/>
+      <text x="138" y="27" text-anchor="middle" fill="#1B1B2F" font-size="7.5" font-weight="800" class="mono">EXAM</text>
+
+      <rect x="120" y="38" width="36" height="18" rx="5" fill="#FFC4D6" stroke="#1B1B2F" stroke-width="1.6"/>
+      <text x="138" y="50" text-anchor="middle" fill="#1B1B2F" font-size="7.5" font-weight="800" class="mono">AI</text>
+
+      <rect x="120" y="61" width="36" height="18" rx="5" fill="#FF6B4A" stroke="#1B1B2F" stroke-width="1.6"/>
+      <text x="138" y="73" text-anchor="middle" fill="#FFF9ED" font-size="7.5" font-weight="800" class="mono">LIVE</text>
+    </g>
+
+    <text x="22" y="80" fill="#1B1B2F" font-size="32" font-weight="900" letter-spacing="-0.8" class="sans">Prep404</text>
+    <text x="22" y="103" fill="#544516" font-size="11.5" font-weight="700" class="mono">Failure Not Found</text>
+
+    <text x="22" y="136" fill="#1B1B2F" font-size="13" font-weight="600" class="sans">Full-stack EdTech platform — Flutter mobile app,</text>
+    <text x="22" y="155" fill="#1B1B2F" font-size="13" font-weight="600" class="sans">Staff &amp; Mentor portals, exams, battles &amp; mentoring.</text>
+
+    <!-- Tags -->
+    <g transform="translate(22, 180)" class="mono" font-size="10.5" font-weight="700">
+      <rect x="0" y="0" width="82" height="26" rx="13" fill="#FFF9ED" stroke="#1B1B2F" stroke-width="2"/>
+      <text x="41" y="16.5" text-anchor="middle" fill="#1B1B2F">TypeScript</text>
+
+      <rect x="90" y="0" width="66" height="26" rx="13" fill="#FFF9ED" stroke="#1B1B2F" stroke-width="2"/>
+      <text x="123" y="16.5" text-anchor="middle" fill="#1B1B2F">Flutter</text>
+
+      <rect x="164" y="0" width="64" height="26" rx="13" fill="#FFF9ED" stroke="#1B1B2F" stroke-width="2"/>
+      <text x="196" y="16.5" text-anchor="middle" fill="#1B1B2F">Docker</text>
+    </g>
+  </g>
+
+  <!-- CARD 2: EWUMATE (Fresh Mint) -->
+  <g transform="translate(454, 6)">
+    <rect x="6" y="6" width="430" height="226" rx="20" fill="#1B1B2F"/>
+    <rect width="430" height="226" rx="20" fill="#9BF6D5" stroke="#1B1B2F" stroke-width="2.8"/>
+
+    <!-- Top Badge -->
+    <rect x="20" y="18" width="128" height="24" rx="12" fill="#1B1B2F"/>
+    <text x="84" y="34" text-anchor="middle" fill="#9BF6D5" font-size="10.5" font-weight="800" class="mono">★ MAIN THING #2</text>
+
+    <!-- Mini Student App Wireframe -->
+    <g transform="translate(274, 18)">
+      <rect x="3" y="3" width="136" height="94" rx="14" fill="#1B1B2F"/>
+      <rect width="136" height="94" rx="14" fill="#FFF9ED" stroke="#1B1B2F" stroke-width="2.2"/>
+      <circle cx="15" cy="14" r="3" fill="#FF6B4A" stroke="#1B1B2F" stroke-width="1.2"/>
+      <circle cx="25" cy="14" r="3" fill="#FFD23F" stroke="#1B1B2F" stroke-width="1.2"/>
+      <circle cx="35" cy="14" r="3" fill="#2CE5A7" stroke="#1B1B2F" stroke-width="1.2"/>
+      <text x="122" y="17.5" text-anchor="end" fill="#1B1B2F" font-size="8" font-weight="800" class="mono">EWU</text>
+
+      <rect x="12" y="25" width="112" height="24" rx="7" fill="#FFD23F" stroke="#1B1B2F" stroke-width="1.6"/>
+      <rect x="20" y="34" width="54" height="6" rx="3" fill="#1B1B2F"/>
+      <circle cx="110" cy="37" r="4" fill="#FF6B4A" class="pdot"/>
+
+      <rect x="12" y="55" width="53" height="28" rx="7" fill="#BEE0FF" stroke="#1B1B2F" stroke-width="1.6"/>
+      <text x="38.5" y="72" text-anchor="middle" fill="#1B1B2F" font-size="7.5" font-weight="800" class="mono">PWA</text>
+
+      <rect x="71" y="55" width="53" height="28" rx="7" fill="#FFC4D6" stroke="#1B1B2F" stroke-width="1.6"/>
+      <text x="97.5" y="72" text-anchor="middle" fill="#1B1B2F" font-size="7.5" font-weight="800" class="mono">VAULT</text>
+    </g>
+
+    <text x="22" y="80" fill="#1B1B2F" font-size="32" font-weight="900" letter-spacing="-0.8" class="sans">EWUMate</text>
+    <text x="22" y="103" fill="#134B39" font-size="11.5" font-weight="700" class="mono">East West University Companion</text>
+
+    <text x="22" y="136" fill="#1B1B2F" font-size="13" font-weight="600" class="sans">Everyday student suite — fast PWA, study resource</text>
+    <text x="22" y="155" fill="#1B1B2F" font-size="13" font-weight="600" class="sans">vault, admin dashboard &amp; backend services.</text>
+
+    <!-- Tags -->
+    <g transform="translate(22, 180)" class="mono" font-size="10.5" font-weight="700">
+      <rect x="0" y="0" width="82" height="26" rx="13" fill="#FFF9ED" stroke="#1B1B2F" stroke-width="2"/>
+      <text x="41" y="16.5" text-anchor="middle" fill="#1B1B2F">TypeScript</text>
+
+      <rect x="90" y="0" width="54" height="26" rx="13" fill="#FFF9ED" stroke="#1B1B2F" stroke-width="2"/>
+      <text x="117" y="16.5" text-anchor="middle" fill="#1B1B2F">PWA</text>
+
+      <rect x="152" y="0" width="66" height="26" rx="13" fill="#FFF9ED" stroke="#1B1B2F" stroke-width="2"/>
+      <text x="185" y="16.5" text-anchor="middle" fill="#1B1B2F">Flutter</text>
+
+      <rect x="226" y="0" width="58" height="26" rx="13" fill="#FF6B4A" stroke="#1B1B2F" stroke-width="2"/>
+      <text x="255" y="16.5" text-anchor="middle" fill="#FFF9ED">Vault</text>
+    </g>
+  </g>
+
+  <!-- ==================== ROW 2: 3 SPACIOUS BENTO CARDS (3 x 281px, 16.5px gap) ==================== -->
+
+  <!-- CARD 3: PORTFOLIO (Sky Blue) -->
+  <g transform="translate(8, 250)">
+    <rect x="5" y="5" width="281" height="196" rx="18" fill="#1B1B2F"/>
+    <rect width="281" height="196" rx="18" fill="#BEE0FF" stroke="#1B1B2F" stroke-width="2.6"/>
+
+    <!-- Browser Window Graphic -->
+    <g transform="translate(18, 16)">
+      <rect x="2" y="2" width="245" height="58" rx="12" fill="#1B1B2F"/>
+      <rect width="245" height="58" rx="12" fill="#FFF9ED" stroke="#1B1B2F" stroke-width="2"/>
+      <circle cx="16" cy="14" r="3" fill="#FF6B4A"/>
+      <circle cx="26" cy="14" r="3" fill="#FFD23F"/>
+      <circle cx="36" cy="14" r="3" fill="#2CE5A7"/>
+      <rect x="52" y="8" width="176" height="13" rx="6.5" fill="#E8F3FF" stroke="#1B1B2F" stroke-width="1.2"/>
+      <text x="140" y="17.5" text-anchor="middle" fill="#1B1B2F" font-size="8.5" font-weight="700" class="mono">https://rxxeron.github.io</text>
+      <rect x="16" y="32" width="110" height="8" rx="4" fill="#FFD23F" stroke="#1B1B2F" stroke-width="1.2"/>
+      <rect x="16" y="44" width="170" height="5" rx="2.5" fill="#1B1B2F" opacity="0.22"/>
+    </g>
+
+    <text x="20" y="106" fill="#1B1B2F" font-size="21" font-weight="900" class="sans">Portfolio</text>
+    <text x="20" y="128" fill="#1E354D" font-size="12" font-weight="600" class="sans">My personal corner of the web</text>
+    <text x="20" y="145" fill="#1E354D" font-size="12" font-weight="600" class="sans">&amp; interactive project showcase.</text>
+
+    <rect x="20" y="159" width="108" height="24" rx="12" fill="#FFF9ED" stroke="#1B1B2F" stroke-width="1.8"/>
+    <text x="74" y="174.5" text-anchor="middle" fill="#1B1B2F" font-size="10" font-weight="800" class="mono">TypeScript ↗</text>
+  </g>
+
+  <!-- CARD 4: BENCHLY (Berry Pink + Hopping Chat Bubbles) -->
+  <g transform="translate(305.5, 250)">
+    <rect x="5" y="5" width="281" height="196" rx="18" fill="#1B1B2F"/>
+    <rect width="281" height="196" rx="18" fill="#FFC4D6" stroke="#1B1B2F" stroke-width="2.6"/>
+
+    <!-- Anonymous Chat Graphic -->
+    <g transform="translate(18, 16)">
+      <rect x="2" y="2" width="245" height="58" rx="12" fill="#1B1B2F"/>
+      <rect width="245" height="58" rx="12" fill="#FFF9ED" stroke="#1B1B2F" stroke-width="2"/>
+      <g class="hop-a">
+        <rect x="14" y="10" width="118" height="16" rx="8" fill="#FFD23F" stroke="#1B1B2F" stroke-width="1.5"/>
+        <text x="26" y="21" fill="#1B1B2F" font-size="8.5" font-weight="800" class="mono">anon: hey there!</text>
+      </g>
+      <g class="hop-b">
+        <rect x="116" y="32" width="116" height="16" rx="8" fill="#FF6B4A" stroke="#1B1B2F" stroke-width="1.5"/>
+        <text x="128" y="43" fill="#FFF9ED" font-size="8.5" font-weight="800" class="mono">you: what's up?</text>
+      </g>
+    </g>
+
+    <text x="20" y="106" fill="#1B1B2F" font-size="21" font-weight="900" class="sans">Benchly</text>
+    <text x="20" y="128" fill="#4A1F2E" font-size="12" font-weight="600" class="sans">Anonymous real-time chat app</text>
+    <text x="20" y="145" fill="#4A1F2E" font-size="12" font-weight="600" class="sans">for quick, candid conversations.</text>
+
+    <rect x="20" y="159" width="108" height="24" rx="12" fill="#FFF9ED" stroke="#1B1B2F" stroke-width="1.8"/>
+    <text x="74" y="174.5" text-anchor="middle" fill="#1B1B2F" font-size="10" font-weight="800" class="mono">TypeScript</text>
+  </g>
+
+  <!-- CARD 5: BOOKSCANNER (Warm Peach + Animated Barcode Laser) -->
+  <g transform="translate(603, 250)">
+    <rect x="5" y="5" width="281" height="196" rx="18" fill="#1B1B2F"/>
+    <rect width="281" height="196" rx="18" fill="#FFD6BA" stroke="#1B1B2F" stroke-width="2.6"/>
+
+    <!-- Barcode Scanner Graphic -->
+    <g transform="translate(18, 16)">
+      <rect x="2" y="2" width="245" height="58" rx="12" fill="#1B1B2F"/>
+      <rect width="245" height="58" rx="12" fill="#FFF9ED" stroke="#1B1B2F" stroke-width="2"/>
+      <!-- Scanner Corner Brackets -->
+      <path d="M 48 16 V 10 H 56 M 197 16 V 10 H 189 M 48 42 V 48 H 56 M 197 42 V 48 H 189" fill="none" stroke="#1B1B2F" stroke-width="2" stroke-linecap="round"/>
+      <!-- Barcode Bars -->
+      <g fill="#1B1B2F" transform="translate(66, 14)">
+        <rect x="0" y="0" width="3" height="30"/>
+        <rect x="6" y="0" width="7" height="30"/>
+        <rect x="17" y="0" width="2" height="30"/>
+        <rect x="23" y="0" width="5" height="30"/>
+        <rect x="33" y="0" width="3" height="30"/>
+        <rect x="40" y="0" width="8" height="30"/>
+        <rect x="52" y="0" width="2" height="30"/>
+        <rect x="58" y="0" width="6" height="30"/>
+        <rect x="68" y="0" width="3" height="30"/>
+        <rect x="75" y="0" width="5" height="30"/>
+        <rect x="84" y="0" width="3" height="30"/>
+        <rect x="91" y="0" width="7" height="30"/>
+        <rect x="102" y="0" width="3" height="30"/>
+        <rect x="109" y="0" width="4" height="30"/>
+      </g>
+      <!-- Scanning Laser -->
+      <rect x="52" y="13" width="141" height="2.8" rx="1.4" fill="#FF6B4A" class="laser"/>
+    </g>
+
+    <text x="20" y="106" fill="#1B1B2F" font-size="21" font-weight="900" class="sans">BookScanner</text>
+    <text x="20" y="128" fill="#4D2D18" font-size="12" font-weight="600" class="sans">Fast, lightweight web utility</text>
+    <text x="20" y="145" fill="#4D2D18" font-size="12" font-weight="600" class="sans">for scanning books on the go.</text>
+
+    <rect x="20" y="159" width="94" height="24" rx="12" fill="#FFF9ED" stroke="#1B1B2F" stroke-width="1.8"/>
+    <text x="67" y="174.5" text-anchor="middle" fill="#1B1B2F" font-size="10" font-weight="800" class="mono">HTML5 · JS</text>
+  </g>
+
+  <!-- ==================== ROW 3: 2 WIDE BENTO CARDS (2 x 430px, 16px gap) ==================== -->
+
+  <!-- CARD 6: ROUTINEGEN (Soft Lilac + Weekly Schedule Graphic) -->
+  <g transform="translate(8, 464)">
+    <rect x="5" y="5" width="430" height="156" rx="18" fill="#1B1B2F"/>
+    <rect width="430" height="156" rx="18" fill="#E0D4FF" stroke="#1B1B2F" stroke-width="2.6"/>
+
+    <!-- Right-Side Colorful Timetable Illustration -->
+    <g transform="translate(248, 20)">
+      <rect x="3" y="3" width="162" height="114" rx="14" fill="#1B1B2F"/>
+      <rect width="162" height="114" rx="14" fill="#FFF9ED" stroke="#1B1B2F" stroke-width="2"/>
+      <text x="14" y="20" fill="#1B1B2F" font-size="8.5" font-weight="800" class="mono">SUN  MON  TUE  WED</text>
+      <line x1="12" y1="27" x2="150" y2="27" stroke="#1B1B2F" stroke-width="1.2" opacity="0.25"/>
+      <rect x="12" y="34" width="40" height="18" rx="5" fill="#FFD23F" stroke="#1B1B2F" stroke-width="1.4"/>
+      <rect x="58" y="34" width="42" height="18" rx="5" fill="#9BF6D5" stroke="#1B1B2F" stroke-width="1.4"/>
+      <rect x="106" y="34" width="44" height="18" rx="5" fill="#FFC4D6" stroke="#1B1B2F" stroke-width="1.4"/>
+
+      <rect x="12" y="58" width="64" height="18" rx="5" fill="#BEE0FF" stroke="#1B1B2F" stroke-width="1.4"/>
+      <rect x="82" y="58" width="68" height="18" rx="5" fill="#FF6B4A" stroke="#1B1B2F" stroke-width="1.4"/>
+
+      <rect x="12" y="82" width="46" height="18" rx="5" fill="#9BF6D5" stroke="#1B1B2F" stroke-width="1.4"/>
+      <rect x="64" y="82" width="86" height="18" rx="5" fill="#FFD23F" stroke="#1B1B2F" stroke-width="1.4"/>
+    </g>
+
+    <text x="22" y="46" fill="#1B1B2F" font-size="23" font-weight="900" class="sans">RoutineGen</text>
+    <text x="22" y="72" fill="#322252" font-size="12.5" font-weight="600" class="sans">University schedule parser &amp;</text>
+    <text x="22" y="90" fill="#322252" font-size="12.5" font-weight="600" class="sans">automated class routine builder.</text>
+
+    <g transform="translate(22, 112)" class="mono" font-size="10" font-weight="800">
+      <rect x="0" y="0" width="88" height="24" rx="12" fill="#FFF9ED" stroke="#1B1B2F" stroke-width="1.8"/>
+      <text x="44" y="15.5" text-anchor="middle" fill="#1B1B2F">MERN Stack</text>
+      <rect x="96" y="0" width="64" height="24" rx="12" fill="#1B1B2F"/>
+      <text x="128" y="15.5" text-anchor="middle" fill="#E0D4FF">Private</text>
+    </g>
+  </g>
+
+  <!-- CARD 7: SWMS (Butter Cream + Friendly C Terminal) -->
+  <g transform="translate(454, 464)">
+    <rect x="5" y="5" width="430" height="156" rx="18" fill="#1B1B2F"/>
+    <rect width="430" height="156" rx="18" fill="#FFF2A6" stroke="#1B1B2F" stroke-width="2.6"/>
+
+    <!-- Right-Side Retro Terminal Illustration -->
+    <g transform="translate(248, 20)">
+      <rect x="3" y="3" width="162" height="114" rx="14" fill="#1B1B2F"/>
+      <rect width="162" height="114" rx="14" fill="#1B1B2F" stroke="#1B1B2F" stroke-width="2"/>
+      <circle cx="16" cy="15" r="3" fill="#FF6B4A"/>
+      <circle cx="27" cy="15" r="3" fill="#FFD23F"/>
+      <circle cx="38" cy="15" r="3" fill="#2CE5A7"/>
+      <line x1="0" y1="26" x2="162" y2="26" stroke="#333352" stroke-width="1"/>
+      <text x="14" y="46" fill="#9BF6D5" font-size="10" class="mono">$ gcc swms.c</text>
+      <text x="14" y="64" fill="#FFF9ED" font-size="10" class="mono">$ ./swms</text>
+      <text x="14" y="84" fill="#FFD23F" font-size="10" class="mono">&gt; all systems ok!</text>
+      <rect x="122" y="75" width="6" height="11" fill="#FF6B4A" class="cur"/>
+    </g>
+
+    <text x="22" y="46" fill="#1B1B2F" font-size="23" font-weight="900" class="sans">SWMS</text>
+    <text x="22" y="72" fill="#4A4114" font-size="12.5" font-weight="600" class="sans">Core management system</text>
+    <text x="22" y="90" fill="#4A4114" font-size="12.5" font-weight="600" class="sans">engineered from scratch in C.</text>
+
+    <g transform="translate(22, 112)" class="mono" font-size="10" font-weight="800">
+      <rect x="0" y="0" width="46" height="24" rx="12" fill="#FFF9ED" stroke="#1B1B2F" stroke-width="1.8"/>
+      <text x="23" y="15.5" text-anchor="middle" fill="#1B1B2F">C</text>
+      <rect x="54" y="0" width="52" height="24" rx="12" fill="#FF6B4A" stroke="#1B1B2F" stroke-width="1.8"/>
+      <text x="80" y="15.5" text-anchor="middle" fill="#FFF9ED">★ 1</text>
+    </g>
+  </g>
+</svg>
