@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://rxxeron.github.io" target="_blank">
-    <img src="./assets/hero-banner.svg" alt="Hi, I'm Rakibul Hasan! (@rxxeron)" width="100%" />
+    <img src="./assets/hero-banner.svg?v=2" alt="Hi, I'm Rakibul Hasan! (@rxxeron)" width="100%" />
   </a>
 </div>
 
@@ -23,7 +23,7 @@
 
 <!-- JOLLY BENTO PROJECT SHOWCASE -->
 <div align="center">
-  <img src="./assets/bento-projects.svg" alt="Featured Projects — Prep404, EWUMate, Portfolio, Benchly, BookScanner, RoutineGen, SWMS" width="100%" />
+  <img src="./assets/bento-projects.svg?v=2" alt="Featured Projects — Prep404, EWUMate, Portfolio, Benchly, BookScanner, RoutineGen, SWMS" width="100%" />
 </div>
 
 <p align="center">
@@ -44,7 +44,7 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/section-divider.svg" alt="" width="100%" />
+  <img src="./assets/section-divider.svg?v=2" alt="" width="100%" />
 </div>
 
 <!-- TOOLS & STACK -->
@@ -84,7 +84,7 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/section-divider.svg" alt="" width="100%" />
+  <img src="./assets/section-divider.svg?v=2" alt="" width="100%" />
 </div>
 
 <!-- ACTIVITY -->
@@ -102,7 +102,7 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/section-divider.svg" alt="" width="100%" />
+  <img src="./assets/section-divider.svg?v=2" alt="" width="100%" />
 </div>
 
 <!-- SOCIALS -->
@@ -130,5 +130,5 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/footer-wave.svg" alt="Thanks for dropping by! Let's build something fun together." width="100%" />
+  <img src="./assets/footer-wave.svg?v=2" alt="Thanks for dropping by! Let's build something fun together." width="100%" />
 </div>
